@@ -1,34 +1,41 @@
 # Hi there, I'm Altay 👋
 
-I'm a Computer Engineering student focused on software engineering, game development, and system architecture. I love building practical tools, exploring game mechanics, and writing clean, scalable code.
+🎓 ITU - Computer Engineering Student  
+🎮 Game Developer & Software Engineer | C# & Unity | Systems & Automation  
+
+---
+
+### 📍 About Me
+
+- 🏛️ **University:** Istanbul Technical University (İTÜ)
+- 💼 **Role:** Computer Engineering Student & Software Developer
+- 🎯 **Focus Areas:** Game Architecture (Unity / C#), System Tools & Automation (Python / Bash), Object-Oriented Design
+- 🚀 **Currently Building:** Modular game mechanics, clean CLI tools, and exploring low-level system concepts
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
 **Languages:**  
-`C#` `Python` `C++` `Dart` `Bash`
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-**Game Dev & Engines:**  
-`Unity`
+**Game Development:**  
+![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
 
-**Frameworks & Technologies:**  
-`Git` `Linux`
-
----
-
-### 📌 Current Focus & Learning
-- 🎮 Deep diving into advanced game architecture, physics systems, and design patterns in Unity.
-- ⚙️ Exploring low-level systems, shell scripting, and backend workflows.
-- 📱 Building functional cross-platform applications with Flutter.
+**Developer Tools & OS:**  
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
 ---
 
-### 📬 Connect with Me
-- **LinkedIn:** www.linkedin.com/in/altay-aksoy
-- **Email:** aksoyal25@itu.edu.tr
+### 📫 Connect
 
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/altay-aksoy)
+[![Mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aksoyal25@itu.edu.tr)
 
 <!--
 **Altay-Aksoy/Altay-Aksoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
