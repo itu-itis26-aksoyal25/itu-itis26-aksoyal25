@@ -32,6 +32,13 @@
 
 ---
 
+### 🎮 Featured Games & Projects
+
+- 🕹️ **[Fikri](https://aksoystudios.itch.io/fikri)** — A cozy virtual pet simulation where you care for your puppy, Fikri! Balance his daily needs, earn XP and coins through interactive mini-games, and level up your companionship. Developed with Unity & C# and playable directly on itch.io.
+  *(Source code maintained in a private repository due to proprietary assets.)*
+
+---
+
 ### 📌 Featured Repositories
 
 - 🧠 **[algorithm-practice](https://github.com/Altay-Aksoy/algorithm-practice)** — Curated algorithm implementations, data structures, and competitive programming solutions in Python & C.
