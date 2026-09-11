@@ -35,6 +35,7 @@
 ### 📌 Featured Repositories
 
 - 🧠 **[algorithm-practice](https://github.com/Altay-Aksoy/algorithm-practice)** — Curated algorithm implementations, data structures, and competitive programming solutions in Python & C.
+- 🚀 **[neetcode-150](https://github.com/Altay-Aksoy/neetcode-150)** — Structured solutions, pattern-based approaches, and complexity analyses for the NeetCode 150 roadmap in Python.
 
 ---
 
