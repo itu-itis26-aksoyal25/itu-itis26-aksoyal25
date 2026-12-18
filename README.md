@@ -49,7 +49,7 @@
 ### 📊 GitHub Activity
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com/?user=Altay-Aksoy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=itu-itis26-aksoyal25&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 
